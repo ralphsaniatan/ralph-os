@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="100%" height="100%">
+      <rect width="100%" height="100%" fill="transparent" />
+      <style>
+        .ascii-text { font-family: monospace; font-size: 20px; fill: currentColor; }
+      </style>
+      <g class="ascii-text">
+        <text x="0" y="20" xml:space="preserve">444444445455444443333443444423323333333335653333344433444554</text>
+    <text x="0" y="40" xml:space="preserve">5556544444444333322234568$$$99853222232233343222333333343454</text>
+    <text x="0" y="60" xml:space="preserve">45665444444432222226$#@@@#######W964333222245333445433333333</text>
+    <text x="0" y="80" xml:space="preserve">444434444443322369$########W##WWWWWW722232233223455333334332</text>
+    <text x="0" y="100" xml:space="preserve">334433334333225#########WWWW#WW$$WWWW94331011112233333433222</text>
+    <text x="0" y="120" xml:space="preserve">33344333332335W######WW$$$$WW$$$W$WW##$731111111122233332222</text>
+    <text x="0" y="140" xml:space="preserve">3333333333338#####WWW$WWW$WW#WWW#W#W####93111100112222222222</text>
+    <text x="0" y="160" xml:space="preserve">333333333224$###WWW$$9$999$$$99999$$W####5110000011222222221</text>
+    <text x="0" y="180" xml:space="preserve">332222322223W##WW987665433343333445778W##9000000000112222211</text>
+    <text x="0" y="200" xml:space="preserve">3332223211227#WW96655321110000012345669W#W101000000011111111</text>
+    <text x="0" y="220" xml:space="preserve">3333354221214#W$8555310??!!a!!!?0123458W##510000001110001111</text>
+    <text x="0" y="240" xml:space="preserve">3323332222223WW$754320?aababaaaa!0133569W#500?00001221111011</text>
+    <text x="0" y="260" xml:space="preserve">22232111112228W9654420?aaaabaaa!?0135557$#50??00011000011111</text>
+    <text x="0" y="280" xml:space="preserve">33343222111127W7656641?abcccccb!24566766$9600000010000000011</text>
+    <text x="0" y="300" xml:space="preserve">3233321221111696552011231?bbcb?12311134487500000111?00000000</text>
+    <text x="0" y="320" xml:space="preserve">3344422322311367213646630!0bc??13322541386300000112000000001</text>
+    <text x="0" y="340" xml:space="preserve">22222112222112773100?!!ab?2!b10a!!!!??0376411100111001111000</text>
+    <text x="0" y="360" xml:space="preserve">333311111111125741!abbcca12!b01!ccccb!1473300?0000?!?00??0??</text>
+    <text x="0" y="380" xml:space="preserve">1224210111111137520abcca030b;a12?bbbb?357000001101?!!???????</text>
+    <text x="0" y="400" xml:space="preserve">11243211211112266420!!?022?c;a121????24560??!!!?02?!!!??!??0</text>
+    <text x="0" y="420" xml:space="preserve">212355443222333573130356566525544665134740??!!!!?000???????0</text>
+    <text x="0" y="440" xml:space="preserve">22224554332223347513026651?!?a!?4542057810???!!!!?2310?????0</text>
+    <text x="0" y="460" xml:space="preserve">22223454234322234864222343!bcc!24336797100???!!!a!?020!??!!!</text>
+    <text x="0" y="480" xml:space="preserve">33333445433332137776564144222224437$$6210010??!!aa!!00?!??!!</text>
+    <text x="0" y="500" xml:space="preserve">44333344320?a;:?764457641111001115$W7343222100??!!a!?0?!!!!!</text>
+    <text x="0" y="520" xml:space="preserve">4555541!c;;;:==+4542236764222234699786?13332111110?!!!!!!!!!</text>
+    <text x="0" y="540" xml:space="preserve">5540ac:;:++:+=--:3321112467777887656780c!01211111110????!!??</text>
+    <text x="0" y="560" xml:space="preserve">0!cbc;:+++:+==-,,+121111112233444466773;;!??012332100000110?</text>
+    <text x="0" y="580" xml:space="preserve">abcb;:+++++====-,,-b1001001112223555675;;bba!!!?011111013110</text>
+    <text x="0" y="600" xml:space="preserve">cc;c:+++++=======,,,=a10000001122223453:+;cbbabbba!?01113310</text>
+    <text x="0" y="620" xml:space="preserve">;;::++++++======---,,.=b000??011100122c==:;;ccbbbbbba?021211</text>
+    <text x="0" y="640" xml:space="preserve">:+::+++++=====------,,..=!10000000111b=--++::;;cbbbaba?03576</text>
+    <text x="0" y="660" xml:space="preserve">+=++=+=====----------,,,,,:!11100010;---==+++::;ccbbaa!a1389</text>
+    <text x="0" y="680" xml:space="preserve">+++======-------------,-,,.,-c000?b+---=====+++:;;cbba!a!138</text>
+    <text x="0" y="700" xml:space="preserve">=++=====-------------------,,-,---,---======+++::;;cba!!a?24</text>
+    <text x="0" y="720" xml:space="preserve">=+======-----------------------,,,--========+++:::;ccba!?a02</text>
+    <text x="0" y="740" xml:space="preserve">+========-------------------------=========+++++::;;cba!??!1</text>
+    <text x="0" y="760" xml:space="preserve">==========--------------------============+++++:::;;cbba?100</text>
+    <text x="0" y="780" xml:space="preserve">=============----------------============++++++::;;;cbba?220</text>
+    <text x="0" y="800" xml:space="preserve">+++==============--====================+++++++:::;;ccba!?230</text>
+    <text x="0" y="820" xml:space="preserve">:+++++===============================++++++++:::;;;ccba!0342</text>
+    <text x="0" y="840" xml:space="preserve">;::++++++===============+=++========++++++:::::;;;ccbba!1442</text>
+    <text x="0" y="860" xml:space="preserve">;;::::+++++++++++++=++++++====++++++++++:::::::;;;ccba!?2534</text>
+    <text x="0" y="880" xml:space="preserve">cc;;:::::+++++++++++++++++++++++++:::::::;;;;;;;;;cbba!03554</text>
+    <text x="0" y="900" xml:space="preserve">bbcc;;;:::::::+++++++++++++++:::::::;;;;;;;;;;;;;ccba!?15654</text>
+  </g>
+</svg>
